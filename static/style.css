@@ -1,16 +1,17 @@
 :root {
   color-scheme: light;
-  --fons: #f6f2e9;
+  --fons: #faf6f1;
   --panelis: #fffdf8;
   --teksts: #28271f;
   --klusais-teksts: #68675c;
-  --akcents: #315b45;
-  --akcents-tumss: #244634;
-  --akcenta-gai: #e7eee6;
+  --akcents: #6f4e37;
+  --akcents-tumss: #523a29;
+  --akcenta-gai: #f0e5dc;
+  --akcenta-gai-hover: #e3d3c7;
   --linija: #e5dfd1;
   --kluda: #a52e28;
-  --veiksme: #315b45;
-  --ena: 0 16px 42px rgba(48, 47, 37, 0.08);
+  --veiksme: #6f4e37;
+  --ena: 0 16px 42px rgba(77, 54, 37, 0.08);
 }
 
 * {
@@ -21,9 +22,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
-  background:
-    radial-gradient(ellipse at 12% 0%, rgba(229, 213, 176, 0.32), transparent 34rem),
-    var(--fons);
+  background: var(--fons);
   color: var(--teksts);
   font-family: "Segoe UI", Arial, sans-serif;
   line-height: 1.5;
@@ -207,7 +206,7 @@ h1 {
 .lauka-grupa input:focus,
 .daudzums:focus {
   border-color: var(--akcents);
-  outline: 3px solid rgba(49, 91, 69, 0.16);
+  outline: 3px solid rgba(111, 78, 55, 0.16);
 }
 
 .kopsumma {
@@ -222,7 +221,7 @@ h1 {
   min-height: 2.8rem;
   padding: 0.65rem 1.1rem;
   border: 0;
-  border-radius: 0.65rem;
+  border-radius: 0.75rem;
   cursor: pointer;
   font-weight: 700;
   transition: background-color 140ms ease, transform 140ms ease;
@@ -233,7 +232,7 @@ h1 {
 }
 
 .poga:focus-visible {
-  outline: 3px solid rgba(49, 91, 69, 0.3);
+  outline: 3px solid rgba(111, 78, 55, 0.3);
   outline-offset: 3px;
 }
 
@@ -261,7 +260,7 @@ h1 {
 }
 
 .poga-otra:hover {
-  background: #dce8da;
+  background: var(--akcenta-gai-hover);
 }
 
 .pazinojums {
@@ -327,7 +326,7 @@ h1 {
   margin: 0;
 }
 
-@media (max-width: 540px) {
+@media (max-width: 600px) {
   .lapas-galvene {
     padding: 2.5rem 1rem 1.75rem;
   }
@@ -346,6 +345,11 @@ h1 {
   .ediena-karte {
     gap: 0.5rem;
     padding: 0.8rem;
+  }
+
+  .daudzuma-lauks {
+    grid-column: 1;
+    justify-content: flex-start;
   }
 
   .pasutijuma-apaksdala {
