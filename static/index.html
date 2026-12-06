@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2e9">
+  <title>Kafejnīca „Pupiņa”</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="lapas-galvene">
+    <p class="mazais-virsraksts">Svaigi pagatavots ar rūpēm</p>
+    <h1>Kafejnīca „Pupiņa”</h1>
+    <p class="galvenes-apraksts">Izvēlies kaut ko gardu un pasūti tepat.</p>
+  </header>
+
+  <main class="saturs">
+    <form id="pasutijuma-forma" class="panelis">
+      <section id="edienkarte" aria-labelledby="edienkartes-virsraksts">
+        <div class="sadalas-virsraksts">
+          <p class="mazais-virsraksts">Mūsu piedāvājums</p>
+          <h2 id="edienkartes-virsraksts">Ēdienkarte</h2>
+        </div>
+        <p id="edienkartes-ielades-zinojums" class="paligteksts" aria-live="polite">
+          Ēdienkarte tiek ielādēta…
+        </p>
+        <div id="edienkartes-saturs"></div>
+      </section>
+
+      <div class="pasutijuma-apaksdala">
+        <div class="lauka-grupa">
+          <label for="klients">Tavs vārds</label>
+          <input
+            id="klients"
+            name="klients"
+            type="text"
+            maxlength="40"
+            autocomplete="name"
+            placeholder="Piemēram, Marta"
+            required
+          >
+        </div>
+        <p id="kopsumma" class="kopsumma">Kopā: 0,00 €</p>
+        <button id="pasutit-poga" class="poga poga-galvena" type="submit">Pasūtīt</button>
+        <p id="pasutijuma-pazinojums" class="pazinojums" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+
+    <section id="statuss" class="panelis statusa-panelis" aria-labelledby="statusa-virsraksts">
+      <div class="sadalas-virsraksts">
+        <p class="mazais-virsraksts">Jau pasūtīji?</p>
+        <h2 id="statusa-virsraksts">Pārbaudi pasūtījuma statusu</h2>
+      </div>
+      <form id="statusa-forma" class="statusa-forma">
+        <div class="lauka-grupa">
+          <label for="pasutijuma-numurs">Pasūtījuma numurs</label>
+          <input
+            id="pasutijuma-numurs"
+            name="pasutijuma-numurs"
+            type="number"
+            min="1"
+            step="1"
+            inputmode="numeric"
+            required
+          >
+        </div>
+        <button class="poga poga-otra" type="submit">Pārbaudīt</button>
+      </form>
+      <div id="statusa-rezultats" class="statusa-rezultats" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="lapas-kajene">
+    <p>Paldies, ka iegriezies kafejnīcā „Pupiņa”!</p>
+  </footer>
+</body>
+</html>

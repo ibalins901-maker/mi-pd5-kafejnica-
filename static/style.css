@@ -1,0 +1,373 @@
+:root {
+  color-scheme: light;
+  --fons: #f6f2e9;
+  --panelis: #fffdf8;
+  --teksts: #28271f;
+  --klusais-teksts: #68675c;
+  --akcents: #315b45;
+  --akcents-tumss: #244634;
+  --akcenta-gai: #e7eee6;
+  --linija: #e5dfd1;
+  --kluda: #a52e28;
+  --veiksme: #315b45;
+  --ena: 0 16px 42px rgba(48, 47, 37, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(229, 213, 176, 0.32), transparent 34rem),
+    var(--fons);
+  color: var(--teksts);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.lapas-galvene {
+  padding: 3.5rem 1.25rem 2.5rem;
+  text-align: center;
+}
+
+.mazais-virsraksts {
+  margin: 0 0 0.35rem;
+  color: var(--akcents);
+  font-size: 0.76rem;
+  font-weight: 750;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+}
+
+h1 {
+  margin-bottom: 0.55rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.2rem, 7vw, 3.8rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+}
+
+.galvenes-apraksts {
+  margin-bottom: 0;
+  color: var(--klusais-teksts);
+  font-size: 1.05rem;
+}
+
+.saturs {
+  display: grid;
+  width: min(100% - 2rem, 760px);
+  gap: 1.25rem;
+  margin: 0 auto 3rem;
+}
+
+.panelis {
+  min-width: 0;
+  padding: clamp(1.25rem, 5vw, 2rem);
+  border: 1px solid rgba(229, 223, 209, 0.85);
+  border-radius: 1.2rem;
+  background: var(--panelis);
+  box-shadow: var(--ena);
+}
+
+.sadalas-virsraksts {
+  margin-bottom: 1.4rem;
+}
+
+.sadalas-virsraksts h2 {
+  margin-bottom: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.65rem, 5vw, 2.15rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.paligteksts {
+  color: var(--klusais-teksts);
+}
+
+.kategorija {
+  margin-top: 1.7rem;
+}
+
+.kategorija:first-child {
+  margin-top: 0;
+}
+
+.kategorija h3 {
+  margin-bottom: 0.75rem;
+  color: var(--akcents);
+  font-size: 1rem;
+}
+
+.edienu-saraksts {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.ediena-karte {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.45rem 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--linija);
+  border-radius: 0.8rem;
+  background: #fff;
+}
+
+.ediena-karte h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.ediena-cena {
+  margin: 0;
+  color: var(--klusais-teksts);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.daudzuma-lauks {
+  grid-column: 2;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  color: var(--klusais-teksts);
+  font-size: 0.88rem;
+}
+
+.daudzums {
+  width: 4.5rem;
+  min-height: 2.5rem;
+  padding: 0.35rem;
+  border: 1px solid var(--linija);
+  border-radius: 0.55rem;
+  background: var(--panelis);
+  color: var(--teksts);
+  text-align: center;
+}
+
+.pasutijuma-apaksdala {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--linija);
+}
+
+.lauka-grupa {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.lauka-grupa label {
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.lauka-grupa input {
+  width: 100%;
+  min-height: 2.8rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #cfc8b9;
+  border-radius: 0.6rem;
+  background: #fff;
+  color: var(--teksts);
+}
+
+.lauka-grupa input:focus,
+.daudzums:focus {
+  border-color: var(--akcents);
+  outline: 3px solid rgba(49, 91, 69, 0.16);
+}
+
+.kopsumma {
+  grid-column: 1;
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.poga {
+  min-height: 2.8rem;
+  padding: 0.65rem 1.1rem;
+  border: 0;
+  border-radius: 0.65rem;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.poga:hover {
+  transform: translateY(-1px);
+}
+
+.poga:focus-visible {
+  outline: 3px solid rgba(49, 91, 69, 0.3);
+  outline-offset: 3px;
+}
+
+.poga:disabled {
+  cursor: wait;
+  opacity: 0.7;
+  transform: none;
+}
+
+.poga-galvena {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  min-width: 8.5rem;
+  background: var(--akcents);
+  color: #fff;
+}
+
+.poga-galvena:hover {
+  background: var(--akcents-tumss);
+}
+
+.poga-otra {
+  background: var(--akcenta-gai);
+  color: var(--akcents-tumss);
+}
+
+.poga-otra:hover {
+  background: #dce8da;
+}
+
+.pazinojums {
+  grid-column: 1 / -1;
+  min-height: 1.5rem;
+  margin: 0;
+  font-weight: 650;
+}
+
+.pazinojums-kluda {
+  color: var(--kluda);
+}
+
+.pazinojums-veiksme {
+  color: var(--veiksme);
+}
+
+.statusa-panelis {
+  background: #fbfaf5;
+}
+
+.statusa-forma {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 0.75rem;
+}
+
+.statusa-rezultats {
+  margin-top: 1.25rem;
+}
+
+.statusa-rezultats:empty {
+  display: none;
+}
+
+.statusa-kopsavilkums {
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.statusa-rindas {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.statusa-kopsumma {
+  margin: 0.85rem 0 0;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.lapas-kajene {
+  padding: 0 1rem 2rem;
+  color: var(--klusais-teksts);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.lapas-kajene p {
+  margin: 0;
+}
+
+@media (max-width: 540px) {
+  .lapas-galvene {
+    padding: 2.5rem 1rem 1.75rem;
+  }
+
+  .saturs {
+    width: min(100% - 1rem, 760px);
+    gap: 0.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .panelis {
+    padding: 1.1rem;
+    border-radius: 0.95rem;
+  }
+
+  .ediena-karte {
+    gap: 0.5rem;
+    padding: 0.8rem;
+  }
+
+  .pasutijuma-apaksdala {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+
+  .kopsumma,
+  .poga-galvena {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .poga-galvena {
+    width: 100%;
+  }
+
+  .statusa-forma {
+    grid-template-columns: 1fr;
+  }
+
+  .statusa-forma .poga {
+    width: 100%;
+  }
+}
