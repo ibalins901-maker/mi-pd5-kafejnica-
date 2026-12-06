@@ -142,4 +142,21 @@ Viena lapa `static/index.html`, ko atver adresē `http://127.0.0.1:5000/`.
 
 ## Precizējumi
 
-(Aizpilda students U1 solī pēc sarunas ar MI aģentu.)
+### P1. Statusa maiņa
+Statuss mainās tikai uz priekšu un tikai par vienu soli:
+jauns → gatavo → gatavs → izsniegts.
+Citāda maiņa (atpakaļ vai pārlecot soli) → 400.
+
+### P2. Viens ēdiens vairākkārt
+Ja vienā pasūtījumā viens ēdiens norādīts vairākās rindās,
+tās apvieno vienā rindā, saskaitot daudzumu.
+Apvienotajam daudzumam arī jābūt 1–10.
+
+### P3. Nepieejamie ēdieni
+Ēdienkartē (gan GET /api/edieni, gan saskarnē)
+rāda tikai pieejamos ēdienus (pieejams = 1).
+
+### P4. Kļūdains pasūtījums
+Ja kaut viena rinda ir kļūdaina, neko nesaglabā:
+ne pasūtījumu, ne tā rindas.
+
